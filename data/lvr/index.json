@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:21:16+00:00",
+ "updated": "2026-12-27T22:52:27+00:00",
  "seasons": [
   "113S4",
   "114S1",
@@ -15,42 +15,42 @@
   "A": {
    "name": "臺北市",
    "districts": 12,
-   "tx": 31456
+   "tx": 31336
   },
   "B": {
    "name": "臺中市",
    "districts": 29,
-   "tx": 75117
+   "tx": 75154
   },
   "C": {
    "name": "基隆市",
    "districts": 7,
-   "tx": 6235
+   "tx": 6279
   },
   "D": {
    "name": "臺南市",
    "districts": 36,
-   "tx": 34029
+   "tx": 34078
   },
   "E": {
    "name": "高雄市",
    "districts": 36,
-   "tx": 54969
+   "tx": 55202
   },
   "F": {
    "name": "新北市",
    "districts": 28,
-   "tx": 76085
+   "tx": 76406
   },
   "G": {
    "name": "宜蘭縣",
    "districts": 12,
-   "tx": 10324
+   "tx": 10353
   },
   "H": {
    "name": "桃園市",
    "districts": 13,
-   "tx": 69326
+   "tx": 69575
   },
   "I": {
    "name": "嘉義市",
@@ -59,58 +59,58 @@
   },
   "J": {
    "name": "新竹縣",
-   "districts": 11,
-   "tx": 15114
+   "districts": 12,
+   "tx": 15119
   },
   "K": {
    "name": "苗栗縣",
    "districts": 18,
-   "tx": 9461
+   "tx": 9508
   },
   "M": {
    "name": "南投縣",
    "districts": 13,
-   "tx": 4872
+   "tx": 4868
   },
   "N": {
    "name": "彰化縣",
    "districts": 26,
-   "tx": 12254
+   "tx": 12309
   },
   "O": {
    "name": "新竹市",
    "districts": 1,
-   "tx": 7464
+   "tx": 7471
   },
   "P": {
    "name": "雲林縣",
    "districts": 20,
-   "tx": 7835
+   "tx": 7734
   },
   "Q": {
    "name": "嘉義縣",
    "districts": 17,
-   "tx": 4806
+   "tx": 4813
   },
   "T": {
    "name": "屏東縣",
    "districts": 28,
-   "tx": 8690
+   "tx": 8706
   },
   "U": {
    "name": "花蓮縣",
    "districts": 12,
-   "tx": 4022
+   "tx": 4048
   },
   "V": {
    "name": "臺東縣",
    "districts": 12,
-   "tx": 1870
+   "tx": 1878
   },
   "W": {
    "name": "金門縣",
    "districts": 5,
-   "tx": 940
+   "tx": 936
   },
   "X": {
    "name": "澎湖縣",
